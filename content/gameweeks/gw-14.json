@@ -16,8 +16,8 @@
         "en": "Poll: Gameweek 14 captain"
       },
       "description": {
-        "es": "Barry y la dupla del Bournemouth encabezan el ranking, mientras Wirtz llega con la mejor proyección de FPL. Vota por quién debe llevar el brazalete en la Jornada 14.",
-        "en": "Barry and the Bournemouth pair top our ranking, while Wirtz arrives with FPL's best projection. Vote for who should wear the armband in Gameweek 14."
+        "es": "Barry y Evanilson encabezan el ranking, Haaland vuelve al brazalete y Wirtz llega con la mejor proyección de FPL. Vota por quién debe llevar el brazalete en la Jornada 14.",
+        "en": "Barry and Evanilson top our ranking, Haaland returns to the armband conversation and Wirtz arrives with FPL's best projection. Vote for who should wear the armband in Gameweek 14."
       },
       "tag": "poll",
       "cover": "/media/thumbnails/poll-card.jpg",
@@ -43,10 +43,10 @@
             }
           },
           {
-            "id": "tavernier",
+            "id": "haaland",
             "label": {
-              "es": "Marcus Tavernier (HUL, H)",
-              "en": "Marcus Tavernier (HUL, H)"
+              "es": "Erling Haaland (BRE, A)",
+              "en": "Erling Haaland (BRE, A)"
             }
           },
           {
