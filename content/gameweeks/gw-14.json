@@ -1,0 +1,79 @@
+{
+  "gw": 14,
+  "label": {
+    "es": "Jornada 14",
+    "en": "Gameweek 14"
+  },
+  "date": "2026-12-01",
+  "tiles": [
+    {
+      "id": "gw14-capitan-jornada14",
+      "type": "poll",
+      "date": "2026-12-01",
+      "featured": false,
+      "title": {
+        "es": "Encuesta: capitán de la Jornada 14",
+        "en": "Poll: Gameweek 14 captain"
+      },
+      "description": {
+        "es": "Barry y la dupla del Bournemouth encabezan el ranking, mientras Wirtz llega con la mejor proyección de FPL. Vota por quién debe llevar el brazalete en la Jornada 14.",
+        "en": "Barry and the Bournemouth pair top our ranking, while Wirtz arrives with FPL's best projection. Vote for who should wear the armband in Gameweek 14."
+      },
+      "tag": "poll",
+      "cover": "/media/thumbnails/poll-card.jpg",
+      "credit": "Bendito Fantasy",
+      "payload": {
+        "question": {
+          "es": "¿Quién debería ser tu capitán en la Jornada 14?",
+          "en": "Who should be your captain in Gameweek 14?"
+        },
+        "options": [
+          {
+            "id": "barry",
+            "label": {
+              "es": "Thierno Barry (FUL, H)",
+              "en": "Thierno Barry (FUL, H)"
+            }
+          },
+          {
+            "id": "evanilson",
+            "label": {
+              "es": "Evanilson (HUL, H)",
+              "en": "Evanilson (HUL, H)"
+            }
+          },
+          {
+            "id": "tavernier",
+            "label": {
+              "es": "Marcus Tavernier (HUL, H)",
+              "en": "Marcus Tavernier (HUL, H)"
+            }
+          },
+          {
+            "id": "calvert-lewin",
+            "label": {
+              "es": "Dominic Calvert-Lewin (IPS, H)",
+              "en": "Dominic Calvert-Lewin (IPS, H)"
+            }
+          },
+          {
+            "id": "gross",
+            "label": {
+              "es": "Pascal Groß (NFO, A)",
+              "en": "Pascal Groß (NFO, A)"
+            }
+          },
+          {
+            "id": "wirtz",
+            "label": {
+              "es": "Florian Wirtz (CHE, A)",
+              "en": "Florian Wirtz (CHE, A)"
+            }
+          }
+        ],
+        "closesAt": "2026-12-05T11:00:00Z",
+        "expiresAt": "2026-12-07T21:00:00Z"
+      }
+    }
+  ]
+}
