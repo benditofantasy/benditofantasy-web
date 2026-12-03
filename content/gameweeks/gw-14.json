@@ -7,6 +7,27 @@
   "date": "2026-12-01",
   "tiles": [
     {
+      "id": "gw14-podcast",
+      "type": "podcast",
+      "featured": true,
+      "title": {
+        "es": "Jornada 14",
+        "en": "Gameweek 14"
+      },
+      "description": {
+        "es": "",
+        "en": "Bendito Fantasy's Gameweek 14 podcast episode."
+      },
+      "tag": "podcast",
+      "cover": "/media/gw14-podcast.jpg",
+      "credit": "Bendito Fantasy",
+      "date": "2026-12-03",
+      "payload": {
+        "youtubeId": "9sKwla5ooM0",
+        "duration": "1:02:56"
+      }
+    },
+    {
       "id": "gw14-capitan-jornada14",
       "type": "poll",
       "date": "2026-12-01",
