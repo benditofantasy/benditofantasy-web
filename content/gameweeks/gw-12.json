@@ -7,6 +7,32 @@
   "date": "2026-11-25",
   "tiles": [
     {
+      "id": "gw12-mvp",
+      "type": "mvp",
+      "date": "2026-12-03",
+      "title": {
+        "es": "Rey de la Jornada 12",
+        "en": "King of Gameweek 12"
+      },
+      "description": {
+        "es": "Longstaff marcó 2 goles, dio 1 asistencia y mantuvo la portería a cero en la victoria 3-0 del Leeds sobre el Coventry, coronándose Rey de la Jornada 12.",
+        "en": "Longstaff scored 2 goals, registered 1 assist and kept a clean sheet in Leeds's 3-0 win over Coventry, crowning him King of Gameweek 12."
+      },
+      "tag": "mvp",
+      "cover": "/media/players/sean-longstaff.jpg",
+      "credit": "Bendito Fantasy",
+      "payload": {
+        "gw": 12,
+        "season": "2026-27",
+        "playerName": "Longstaff",
+        "points": 19,
+        "statLine": {
+          "es": "2 goles, 1 asistencia, portería a cero, 3 puntos de bonificación · LEE 3-0 COV",
+          "en": "2 goals, 1 assist, clean sheet, 3 bonus points · LEE 3-0 COV"
+        }
+      }
+    },
+    {
       "id": "gw12-podcast",
       "type": "podcast",
       "featured": true,
