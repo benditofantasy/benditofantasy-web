@@ -3,10 +3,9 @@
  *
  * For every gameweek that FPL has finished AND data-checked, and that has no
  * `mvp` tile yet, it takes the official top scorer, looks for a portrait with a
- * matching file name (first in media-inbox/players/, then in
- * public/media/players/), and writes the tile into content/gameweeks/gw-NN.json.
- * Inbox images are resized to JPEG under the 1 MB build limit on the way into
- * public/. No image yet and an empty inbox = nothing to do. Safe to re-run.
+ * matching file name in public/media/players/ (uploads land there through
+ * scripts/import-player-images.mjs), and writes the tile into
+ * content/gameweeks/gw-NN.json. No image yet = nothing to do. Safe to re-run.
  *
  * Run by .github/workflows/publish-mvp.yml.
  *
@@ -15,15 +14,13 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import sharp from "sharp";
+import { slug } from "./lib/slug.mjs";
 
 const ROOT = process.cwd();
-const INBOX = path.join(ROOT, "media-inbox", "players");
 const PLAYERS = path.join(ROOT, "public", "media", "players");
 const GAMEWEEKS = path.join(ROOT, "content", "gameweeks");
 const API = "https://fantasy.premierleague.com/api";
 const IMAGE_RE = /\.(jpe?g|png|webp)$/i;
-const MAX_BYTES = 1024 * 1024;
 
 // FPL's short club names that read badly in a sentence.
 const CLUB_NAMES = {
@@ -41,19 +38,13 @@ async function getJson(url) {
   return res.json();
 }
 
-const slug = (text) =>
-  text
-    .toLowerCase()
-    .replace(/ß/g, "ss")
-    .replace(/ø/g, "o")
-    .replace(/æ/g, "ae")
-    .replace(/ł/g, "l")
-    .normalize("NFD")
-    .replace(/[̀-ͯ]/g, "")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-|-$/g, "");
-
 const tokens = (text) => slug(text).split("-").filter(Boolean);
+
+/** "barry-2" -> { stem: "barry", version: 2 }; a plain name is version 1. */
+function parseName(file) {
+  const [, stem, version] = slug(path.parse(file).name).match(/^(.*?)(?:-(\d+))?$/);
+  return { stem, version: Number(version ?? 1) };
+}
 
 /**
  * A file matches when every word in its name belongs to the player AND it
@@ -61,7 +52,7 @@ const tokens = (text) => slug(text).split("-").filter(Boolean);
  * "thierno-barry" and "barry" match Barry; "thierno" alone does not.
  */
 function matches(file, player) {
-  const fileTokens = tokens(path.parse(file).name);
+  const fileTokens = tokens(parseName(file).stem);
   if (fileTokens.length === 0) return false;
   const known = new Set(
     tokens(`${player.first_name} ${player.second_name} ${player.web_name}`),
@@ -72,19 +63,20 @@ function matches(file, player) {
   return hasDisplayName || hasSurname;
 }
 
-function listImages(dir) {
-  if (!fs.existsSync(dir)) return [];
-  return fs.readdirSync(dir).filter((f) => !f.startsWith(".") && f !== "README.md");
-}
-
-function findImage(dir, player) {
-  const found = listImages(dir).filter((f) => IMAGE_RE.test(f) && matches(f, player));
-  if (found.length > 1) {
-    throw new Error(
-      `More than one image matches ${player.web_name}: ${found.join(", ")}. Keep only one.`,
-    );
-  }
-  return found[0] ?? null;
+/**
+ * The library can hold several portraits of one player. Prefer the fullest name
+ * ("thierno-barry" over "barry"), then the newest version of it.
+ */
+function findImage(player) {
+  if (!fs.existsSync(PLAYERS)) return null;
+  const words = (f) => tokens(parseName(f).stem).length;
+  return (
+    fs
+      .readdirSync(PLAYERS)
+      .filter((f) => IMAGE_RE.test(f) && matches(f, player))
+      .sort((a, b) => words(b) - words(a) || parseName(b).version - parseName(a).version)[0] ??
+    null
+  );
 }
 
 /** "B.Fernandes" -> "Bruno Fernandes"; other display names are kept as-is. */
@@ -222,28 +214,6 @@ async function buildTile(gw, bootstrap, player, cover) {
   };
 }
 
-/** Resizes an inbox portrait into public/ and returns its site path. */
-async function importFromInbox(file, gw) {
-  const base = slug(path.parse(file).name);
-  // Never overwrite: an earlier tile may already be showing that file.
-  const taken = fs.existsSync(path.join(PLAYERS, `${base}.jpg`));
-  const outName = taken ? `${base}-gw${gw}.jpg` : `${base}.jpg`;
-  const source = path.join(INBOX, file);
-  const output = await sharp(fs.readFileSync(source))
-    .rotate() // honour the phone's EXIF orientation
-    .resize({ width: 1400, height: 2100, fit: "inside", withoutEnlargement: true })
-    .flatten({ background: "#000000" })
-    .jpeg({ quality: 82, mozjpeg: true })
-    .toBuffer();
-  if (output.length > MAX_BYTES) {
-    throw new Error(`${file} is still over 1 MB after resizing.`);
-  }
-  fs.mkdirSync(PLAYERS, { recursive: true });
-  fs.writeFileSync(path.join(PLAYERS, outName), output);
-  fs.rmSync(source);
-  return `/media/players/${outName}`;
-}
-
 const gwFile = (gw) => path.join(GAMEWEEKS, `gw-${String(gw).padStart(2, "0")}.json`);
 
 async function main() {
@@ -255,8 +225,7 @@ async function main() {
     const gw = Number(process.argv[previewAt + 1]);
     const player = playerById(bootstrap.events.find((e) => e.id === gw)?.top_element);
     if (!player) throw new Error(`GW${gw} has no top scorer yet.`);
-    const file = findImage(INBOX, player) ?? findImage(PLAYERS, player);
-    console.log(`Matching image: ${file ?? "(none)"}`);
+    console.log(`Matching image: ${findImage(player) ?? "(none)"}`);
     console.log(JSON.stringify(await buildTile(gw, bootstrap, player, "(preview)"), null, 2));
     return;
   }
@@ -273,45 +242,26 @@ async function main() {
     return;
   }
 
-  const waiting = [];
-  let published = 0;
   for (const event of pending) {
     const gw = event.id;
     const player = playerById(event.top_element);
-    const inboxFile = findImage(INBOX, player);
-    const existing = inboxFile ? null : findImage(PLAYERS, player);
+    const image = findImage(player);
     const expected = `${slug(`${player.first_name.split(" ")[0]} ${player.web_name.split(".").at(-1)}`)}.jpg`;
 
-    if (!inboxFile && !existing) {
+    if (!image) {
       console.log(`GW${gw}: waiting for an image of ${player.web_name} (e.g. ${expected}).`);
-      waiting.push(`GW${gw}: ${player.first_name} ${player.second_name} -> ${expected}`);
       continue;
     }
     if (!fs.existsSync(gwFile(gw))) {
       throw new Error(`GW${gw}: image found, but ${path.relative(ROOT, gwFile(gw))} does not exist.`);
     }
 
-    // Build the tile first: if the API fails, the inbox image stays put.
-    const tile = await buildTile(gw, bootstrap, player, "");
-    tile.cover = inboxFile
-      ? await importFromInbox(inboxFile, gw)
-      : `/media/players/${existing}`;
+    const tile = await buildTile(gw, bootstrap, player, `/media/players/${image}`);
 
     const row = JSON.parse(fs.readFileSync(gwFile(gw), "utf8"));
     row.tiles.unshift(tile);
     fs.writeFileSync(gwFile(gw), `${JSON.stringify(row, null, 2)}\n`);
     console.log(`GW${gw}: published ${tile.payload.playerName} with ${tile.cover}.`);
-    published += 1;
-  }
-
-  // An uploaded file that matched no pending MVP is almost always a naming
-  // mistake. Fail so the alert reaches a human — but never block a publish.
-  const leftovers = listImages(INBOX);
-  if (published === 0 && waiting.length > 0 && leftovers.length > 0) {
-    throw new Error(
-      `Inbox file(s) did not match a pending MVP: ${leftovers.join(", ")}. ` +
-        `Expected: ${waiting.join("; ")}. Use .jpg, .png or .webp.`,
-    );
   }
 }
 

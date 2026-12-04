@@ -1,10 +1,14 @@
-name: Publish gameweek MVP
+name: Player images and gameweek MVP
 
-# Publishes the "King of the Gameweek" tile once there is a portrait for FPL's
-# official top scorer — see scripts/publish-mvp.mjs. Upload the portrait to
-# media-inbox/players/ (steps in media-inbox/players/README.md). Runs on that
-# upload, and daily in case the image arrived before FPL finished checking the
-# gameweek's data. Idempotent: a no-op when nothing is pending. No secrets.
+# Two jobs in one run, in order:
+#  1. Every image uploaded to media-inbox/players/ is resized and moved to
+#     public/media/players/, ready to use (scripts/import-player-images.mjs).
+#     Steps for uploading: media-inbox/players/README.md.
+#  2. The "King of the Gameweek" tile is published once that library holds a
+#     portrait of FPL's official top scorer (scripts/publish-mvp.mjs).
+# Runs on each upload, and daily for gameweeks FPL hadn't finished checking.
+# Images are committed first, so an FPL outage can't hold them back.
+# Idempotent: a no-op when nothing is pending. No secrets.
 on:
   push:
     branches: [main]
@@ -36,32 +40,48 @@ jobs:
 
       - run: npm ci
 
+      # A rejected file must not hold back the good ones: keep going, and fail
+      # the run at the end so the alert issue still opens.
+      - name: Resize uploaded player images
+        id: images
+        continue-on-error: true
+        run: node scripts/import-player-images.mjs
+
+      - name: Commit new images straight to main
+        run: |
+          if [ -z "$(git status --porcelain -- public/media/players media-inbox)" ]; then
+            exit 0
+          fi
+          node scripts/validate-content.mjs
+          git config user.name "bendito-bot"
+          git config user.email "actions@github.com"
+          git add -A -- public/media/players media-inbox
+          git commit -m "Add player images"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
       - name: Publish pending MVP tile
         run: node scripts/publish-mvp.mjs
 
-      - name: Check for changes
-        id: diff
-        run: |
-          if [ -n "$(git status --porcelain -- content/gameweeks public/media/players media-inbox)" ]; then
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-          fi
-
       # Same check the Vercel build runs. A failure here stops the commit.
-      - name: Validate content
-        if: steps.diff.outputs.changed == 'true'
-        run: node scripts/validate-content.mjs
-
       - name: Commit MVP tile straight to main
-        if: steps.diff.outputs.changed == 'true'
         run: |
+          if [ -z "$(git status --porcelain -- content/gameweeks)" ]; then
+            exit 0
+          fi
+          node scripts/validate-content.mjs
           git config user.name "bendito-bot"
           git config user.email "actions@github.com"
-          git add -A -- content/gameweeks public/media/players media-inbox
+          git add -- content/gameweeks
           git commit -m "Publish gameweek MVP"
           git pull --rebase origin main
           git push origin HEAD:main
+
+      - name: Report rejected images
+        if: steps.images.outcome == 'failure'
+        run: |
+          echo "::error::Some uploads were rejected. See the 'Resize uploaded player images' step."
+          exit 1
 
       - name: Open/update alert issue on failure
         if: failure()
@@ -77,7 +97,7 @@ jobs:
               per_page: 100,
             });
             const existing = open.find((i) => i.title === title && !i.pull_request);
-            const body = `The MVP publish run failed.\n\nFailed run: ${runUrl}\n\nOpen the run and read the "Publish pending MVP tile" step. The most common cause is an image in \`media-inbox/players/\` whose name doesn't match the MVP (the log shows the expected name). See \`media-inbox/players/README.md\`. This issue auto-closes on the next successful run.`;
+            const body = `The player images / MVP run failed.\n\nFailed run: ${runUrl}\n\nOpen the run: if an upload was rejected, the "Resize uploaded player images" step names the file and the reason (usually a generic name like "image.jpg", or an unsupported format). Rejected files stay in media-inbox/players/. See its README. This issue auto-closes on the next successful run.`;
             if (existing) {
               await github.rest.issues.createComment({
                 owner: context.repo.owner,
