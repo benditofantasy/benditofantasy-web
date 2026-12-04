@@ -152,6 +152,102 @@
         "closesAt": "2026-11-21T11:00:00Z",
         "expiresAt": "2026-11-24T21:00:00Z"
       }
+    },
+    {
+      "id": "fpl-stats-attack-2026-27-gw11",
+      "type": "chart",
+      "title": {
+        "es": "GW11 — Equipos más goleadores",
+        "en": "GW11 — Top scorers"
+      },
+      "description": {
+        "es": "Goles a favor por equipo hasta la GW11.",
+        "en": "Goals for by team through GW11."
+      },
+      "tag": "chart",
+      "cover": "/media/thumbnails/stats-card.jpg",
+      "credit": "Datos: FPL oficial",
+      "date": "2026-12-04",
+      "payload": {
+        "chartType": "bar",
+        "seriesLabel": {
+          "es": "Goles a favor",
+          "en": "Goals for"
+        },
+        "labels": [
+          "BHA",
+          "MCI",
+          "BRE",
+          "CHE",
+          "BOU",
+          "LIV",
+          "ARS",
+          "IPS",
+          "NEW",
+          "AVL"
+        ],
+        "values": [
+          26,
+          22,
+          20,
+          20,
+          18,
+          18,
+          17,
+          15,
+          15,
+          14
+        ],
+        "unit": ""
+      }
+    },
+    {
+      "id": "fpl-stats-defense-2026-27-gw11",
+      "type": "chart",
+      "title": {
+        "es": "GW11 — Peores defensas",
+        "en": "GW11 — Most goals conceded"
+      },
+      "description": {
+        "es": "Goles en contra por equipo hasta la GW11.",
+        "en": "Goals conceded by team through GW11."
+      },
+      "tag": "chart",
+      "cover": "/media/thumbnails/stats-card.jpg",
+      "credit": "Datos: FPL oficial",
+      "date": "2026-12-04",
+      "payload": {
+        "chartType": "bar",
+        "seriesLabel": {
+          "es": "Goles en contra",
+          "en": "Goals conceded"
+        },
+        "labels": [
+          "CRY",
+          "MUN",
+          "IPS",
+          "COV",
+          "CHE",
+          "NEW",
+          "AVL",
+          "SUN",
+          "NFO",
+          "BOU"
+        ],
+        "values": [
+          27,
+          23,
+          22,
+          21,
+          20,
+          18,
+          17,
+          17,
+          15,
+          14
+        ],
+        "unit": ""
+      }
     }
   ]
 }
