@@ -97,33 +97,6 @@
       }
     },
     {
-      "id": "bluesky-3n3rfzq2vlc26",
-      "type": "social",
-      "title": {
-        "es": "Nueva publicación",
-        "en": "New post"
-      },
-      "description": {
-        "es": "Harvey Barnes nos recuerda el valor de los grandes olvidados del FPL.\n\nDiferenciales para diciembre, planificación de chips, ¿adiós a la doble defensa de Arsenal? y una capitanía que invita a ir contr",
-        "en": "Harvey Barnes nos recuerda el valor de los grandes olvidados del FPL.\n\nDiferenciales para diciembre, planificación de chips, ¿adiós a la doble defensa de Arsenal? y una capitanía que invita a ir contr"
-      },
-      "tag": "social",
-      "cover": "/media/thumbnails/social-card-1.jpg",
-      "credit": "Bendito Fantasy",
-      "payload": {
-        "platform": "bluesky",
-        "postUrl": "https://bsky.app/profile/benditofantasy.bsky.social/post/3n3rfzq2vlc26",
-        "handle": "@benditofantasy",
-        "atUri": "at://did:plc:b5jfumu2wijvw3g3mtyadlk2/app.bsky.feed.post/3n3rfzq2vlc26",
-        "cid": "bafyreidtnukmbrvfzwvbww2ibjjvjb2m3x3lr3kk3vslp5ower3umptimi",
-        "text": {
-          "es": "Harvey Barnes nos recuerda el valor de los grandes olvidados del FPL.\n\nDiferenciales para diciembre, planificación de chips, ¿adiós a la doble defensa de Arsenal? y una capitanía que invita a ir contra Haaland.\n\nEpisodio 343 | GW14\nyoutube.com/live/9sKwla5...",
-          "en": "Harvey Barnes nos recuerda el valor de los grandes olvidados del FPL.\n\nDiferenciales para diciembre, planificación de chips, ¿adiós a la doble defensa de Arsenal? y una capitanía que invita a ir contra Haaland.\n\nEpisodio 343 | GW14\nyoutube.com/live/9sKwla5..."
-        }
-      },
-      "date": "2026-12-03"
-    },
-    {
       "id": "bluesky-3n3zfvveg6c2t",
       "type": "social",
       "title": {

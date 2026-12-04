@@ -19,8 +19,8 @@
  * podcast script does when no playlist is configured.
  *
  * A social post has no gameweek number to parse out of it the way a podcast
- * title does, so new posts are attached to the current (most recent) gameweek
- * file as a fresh `social` tile — `orderTilesByRecency` (lib/types) then puts
+ * title does, so new posts are attached to the gameweek FPL reports as current
+ * (is_current; newest file at or before it, since rows are often made ahead) as a fresh `social` tile — `orderTilesByRecency` (lib/types) then puts
  * it wherever its real timestamp puts it once the site reads it. The exception
  * is `specialRouting` in social-sync-config.json: a post whose text carries a
  * routed hashtag (e.g. #Mundial2026) files into that special row instead.
@@ -88,12 +88,40 @@ function existingPostUrls() {
   return urls;
 }
 
-function latestGameweekFile() {
-  const files = fs
+const gwNumber = (f) => Number(f.match(/^gw-(\d+)\.json$/)?.[1] ?? -1);
+
+function gameweekFiles() {
+  return fs
     .readdirSync(GAMEWEEKS_DIR)
-    .filter((f) => f.endsWith(".json") && !f.includes("template"));
+    .filter((f) => /^gw-\d+\.json$/.test(f))
+    .sort((a, b) => gwNumber(a) - gwNumber(b));
+}
+
+/**
+ * The gameweek FPL says is in play right now (is_current), or null if the API
+ * can't be reached. Editorial rows are often created a gameweek AHEAD (a
+ * captain poll, a podcast), so "highest-numbered file" is not "this gameweek".
+ */
+async function currentGameweek() {
+  try {
+    const res = await fetch("https://fantasy.premierleague.com/api/bootstrap-static/", {
+      headers: { "User-Agent": "Mozilla/5.0" },
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const events = (await res.json()).events ?? [];
+    return (events.find((e) => e.is_current) ?? events.find((e) => e.is_next))?.id ?? null;
+  } catch (err) {
+    log(`Could not read the current gameweek from FPL (${err.message}); using the newest file.`);
+    return null;
+  }
+}
+
+/** Row for the current gameweek; else the newest file at or before it; else the newest file. */
+function latestGameweekFile(currentGw) {
+  const files = gameweekFiles();
   if (files.length === 0) return null;
-  return files.sort().at(-1);
+  if (currentGw == null) return files.at(-1);
+  return files.filter((f) => gwNumber(f) <= currentGw).at(-1) ?? files.at(-1);
 }
 
 async function fetchBlueskyPosts(handle) {
@@ -227,7 +255,7 @@ function existingSocialTileCount() {
  * routed target that doesn't exist on disk is broken config, not "nothing to
  * do" — throw so the run goes red and the workflow opens the alert issue.
  */
-function targetRowFile(post, config) {
+function targetRowFile(post, config, currentGw) {
   const text = (post.text ?? "").toLowerCase();
   for (const route of config.specialRouting ?? []) {
     if (!route.hashtag || !route.file) continue;
@@ -240,7 +268,7 @@ function targetRowFile(post, config) {
     }
     return filePath;
   }
-  const fileName = latestGameweekFile();
+  const fileName = latestGameweekFile(currentGw);
   return fileName ? path.join(GAMEWEEKS_DIR, fileName) : null;
 }
 
@@ -256,7 +284,7 @@ function upsertSocialTile(tile, isoDate, filePath) {
   return true;
 }
 
-async function syncPlatform(platform, config, synced, watermark) {
+async function syncPlatform(platform, config, synced, watermark, currentGw) {
   let posts;
   if (platform === "bluesky") {
     if (!config.blueskyHandle) {
@@ -338,7 +366,7 @@ async function syncPlatform(platform, config, synced, watermark) {
         text: { es: post.text, en: post.text },
       },
     };
-    if (upsertSocialTile(tile, isoDate, targetRowFile(post, config))) {
+    if (upsertSocialTile(tile, isoDate, targetRowFile(post, config, currentGw))) {
       changed = true;
       coverIndex += 1; // advance the rotation only when a tile was actually added
     }
@@ -352,9 +380,10 @@ async function main() {
   const state = loadState();
   let watermark = state.lastSyncedAt || "";
 
+  const currentGw = await currentGameweek();
   let anyChanged = false;
   for (const platform of ["bluesky", "threads", "instagram"]) {
-    const { changed, newest } = await syncPlatform(platform, config, synced, watermark);
+    const { changed, newest } = await syncPlatform(platform, config, synced, watermark, currentGw);
     anyChanged = anyChanged || changed;
     if (newest && newest > watermark) watermark = newest;
   }
