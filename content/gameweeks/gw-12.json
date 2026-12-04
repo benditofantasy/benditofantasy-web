@@ -121,6 +121,196 @@
         "closesAt": "2026-11-27T18:30:00Z",
         "expiresAt": "2026-11-30T21:00:00Z"
       }
+    },
+    {
+      "id": "fpl-stats-attack-2026-27-gw12",
+      "type": "chart",
+      "title": {
+        "es": "GW12 — Equipos más goleadores",
+        "en": "GW12 — Top scorers"
+      },
+      "description": {
+        "es": "Goles a favor por equipo hasta la GW12.",
+        "en": "Goals for by team through GW12."
+      },
+      "tag": "chart",
+      "cover": "/media/thumbnails/stats-card.jpg",
+      "credit": "Datos: FPL oficial",
+      "date": "2026-12-04",
+      "payload": {
+        "chartType": "bar",
+        "seriesLabel": {
+          "es": "Goles a favor",
+          "en": "Goals for"
+        },
+        "labels": [
+          "BHA",
+          "BRE",
+          "MCI",
+          "CHE",
+          "BOU",
+          "ARS",
+          "LIV",
+          "IPS",
+          "LEE",
+          "AVL"
+        ],
+        "values": [
+          26,
+          24,
+          24,
+          22,
+          20,
+          19,
+          19,
+          17,
+          17,
+          16
+        ],
+        "unit": ""
+      }
+    },
+    {
+      "id": "fpl-stats-defense-2026-27-gw12",
+      "type": "chart",
+      "title": {
+        "es": "GW12 — Peores defensas",
+        "en": "GW12 — Most goals conceded"
+      },
+      "description": {
+        "es": "Goles en contra por equipo hasta la GW12.",
+        "en": "Goals conceded by team through GW12."
+      },
+      "tag": "chart",
+      "cover": "/media/thumbnails/stats-card.jpg",
+      "credit": "Datos: FPL oficial",
+      "date": "2026-12-04",
+      "payload": {
+        "chartType": "bar",
+        "seriesLabel": {
+          "es": "Goles en contra",
+          "en": "Goals conceded"
+        },
+        "labels": [
+          "CRY",
+          "MUN",
+          "COV",
+          "IPS",
+          "CHE",
+          "AVL",
+          "SUN",
+          "NEW",
+          "NFO",
+          "MCI"
+        ],
+        "values": [
+          30,
+          27,
+          24,
+          24,
+          23,
+          19,
+          19,
+          18,
+          17,
+          16
+        ],
+        "unit": ""
+      }
+    },
+    {
+      "id": "fpl-stats-xgxa-2026-27-gw12",
+      "type": "data",
+      "title": {
+        "es": "GW12 — Líderes de xG y xA",
+        "en": "GW12 — xG & xA leaders"
+      },
+      "description": {
+        "es": "Goles y asistencias esperados hasta la GW12.",
+        "en": "Expected goals and assists through GW12."
+      },
+      "tag": "data",
+      "cover": "/media/thumbnails/stats-card.jpg",
+      "credit": "Datos: FPL oficial",
+      "date": "2026-12-04",
+      "payload": {
+        "columns": [
+          {
+            "es": "Jugador",
+            "en": "Player"
+          },
+          {
+            "es": "xG",
+            "en": "xG"
+          },
+          {
+            "es": "xA",
+            "en": "xA"
+          }
+        ],
+        "rows": [
+          [
+            "Haaland",
+            9.03,
+            0.96
+          ],
+          [
+            "Barry",
+            8.43,
+            0.5
+          ],
+          [
+            "Isak",
+            7.48,
+            0.54
+          ],
+          [
+            "Calvert-Lewin",
+            6.14,
+            0.72
+          ],
+          [
+            "Evanilson",
+            5.71,
+            1.26
+          ],
+          [
+            "Mbeumo",
+            5.19,
+            2.15
+          ],
+          [
+            "Tavernier",
+            4.64,
+            2.68
+          ],
+          [
+            "B.Fernandes",
+            4.61,
+            2.63
+          ],
+          [
+            "Barnes",
+            4.53,
+            1.26
+          ],
+          [
+            "Gibbs-White",
+            4.31,
+            2.91
+          ],
+          [
+            "McBurnie",
+            4.26,
+            0.41
+          ],
+          [
+            "Thiago",
+            4.12,
+            1.26
+          ]
+        ]
+      }
     }
   ]
 }
