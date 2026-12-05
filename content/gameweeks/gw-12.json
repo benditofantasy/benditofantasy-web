@@ -311,6 +311,196 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fpl-stats-attack-2026-27-gw13",
+      "type": "chart",
+      "title": {
+        "es": "GW13 — Equipos más goleadores",
+        "en": "GW13 — Top scorers"
+      },
+      "description": {
+        "es": "Goles a favor por equipo hasta la GW13.",
+        "en": "Goals for by team through GW13."
+      },
+      "tag": "chart",
+      "cover": "/media/thumbnails/stats-card.jpg",
+      "credit": "Datos: FPL oficial",
+      "date": "2026-12-05",
+      "payload": {
+        "chartType": "bar",
+        "seriesLabel": {
+          "es": "Goles a favor",
+          "en": "Goals for"
+        },
+        "labels": [
+          "BHA",
+          "MCI",
+          "BRE",
+          "CHE",
+          "LIV",
+          "ARS",
+          "BOU",
+          "AVL",
+          "NEW",
+          "HUL"
+        ],
+        "values": [
+          26,
+          26,
+          25,
+          24,
+          21,
+          20,
+          20,
+          18,
+          18,
+          17
+        ],
+        "unit": ""
+      }
+    },
+    {
+      "id": "fpl-stats-defense-2026-27-gw13",
+      "type": "chart",
+      "title": {
+        "es": "GW13 — Peores defensas",
+        "en": "GW13 — Most goals conceded"
+      },
+      "description": {
+        "es": "Goles en contra por equipo hasta la GW13.",
+        "en": "Goals conceded by team through GW13."
+      },
+      "tag": "chart",
+      "cover": "/media/thumbnails/stats-card.jpg",
+      "credit": "Datos: FPL oficial",
+      "date": "2026-12-05",
+      "payload": {
+        "chartType": "bar",
+        "seriesLabel": {
+          "es": "Goles en contra",
+          "en": "Goals conceded"
+        },
+        "labels": [
+          "CRY",
+          "MUN",
+          "IPS",
+          "CHE",
+          "COV",
+          "SUN",
+          "AVL",
+          "NEW",
+          "NFO",
+          "EVE"
+        ],
+        "values": [
+          32,
+          29,
+          26,
+          24,
+          24,
+          21,
+          20,
+          19,
+          18,
+          17
+        ],
+        "unit": ""
+      }
+    },
+    {
+      "id": "fpl-stats-xgxa-2026-27-gw13",
+      "type": "data",
+      "title": {
+        "es": "GW13 — Líderes de xG y xA",
+        "en": "GW13 — xG & xA leaders"
+      },
+      "description": {
+        "es": "Goles y asistencias esperados hasta la GW13.",
+        "en": "Expected goals and assists through GW13."
+      },
+      "tag": "data",
+      "cover": "/media/thumbnails/stats-card.jpg",
+      "credit": "Datos: FPL oficial",
+      "date": "2026-12-05",
+      "payload": {
+        "columns": [
+          {
+            "es": "Jugador",
+            "en": "Player"
+          },
+          {
+            "es": "xG",
+            "en": "xG"
+          },
+          {
+            "es": "xA",
+            "en": "xA"
+          }
+        ],
+        "rows": [
+          [
+            "Haaland",
+            9.03,
+            0.96
+          ],
+          [
+            "Barry",
+            8.43,
+            0.5
+          ],
+          [
+            "Isak",
+            7.48,
+            0.54
+          ],
+          [
+            "Calvert-Lewin",
+            6.14,
+            0.72
+          ],
+          [
+            "Evanilson",
+            5.71,
+            1.26
+          ],
+          [
+            "Mbeumo",
+            5.19,
+            2.15
+          ],
+          [
+            "Tavernier",
+            4.64,
+            2.68
+          ],
+          [
+            "B.Fernandes",
+            4.61,
+            2.63
+          ],
+          [
+            "Barnes",
+            4.53,
+            1.26
+          ],
+          [
+            "Gibbs-White",
+            4.31,
+            2.91
+          ],
+          [
+            "McBurnie",
+            4.26,
+            0.41
+          ],
+          [
+            "Thiago",
+            4.12,
+            1.26
+          ]
+        ]
+      }
     }
   ]
 }
