@@ -7,6 +7,27 @@
   "date": "2026-12-09",
   "tiles": [
     {
+      "id": "gw15-podcast",
+      "type": "podcast",
+      "featured": true,
+      "title": {
+        "es": "Jornada 15",
+        "en": "Gameweek 15"
+      },
+      "description": {
+        "es": "",
+        "en": "Bendito Fantasy's Gameweek 15 podcast episode."
+      },
+      "tag": "podcast",
+      "cover": "/media/gw15-podcast.jpg",
+      "credit": "Bendito Fantasy",
+      "date": "2026-12-10",
+      "payload": {
+        "youtubeId": "xkREFUqJ2FM",
+        "duration": "57:05"
+      }
+    },
+    {
       "id": "gw15-capitan-jornada15",
       "type": "poll",
       "date": "2026-12-09",
