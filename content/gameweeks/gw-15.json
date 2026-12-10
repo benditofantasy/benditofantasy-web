@@ -1,0 +1,79 @@
+{
+  "gw": 15,
+  "label": {
+    "es": "Jornada 15",
+    "en": "Gameweek 15"
+  },
+  "date": "2026-12-09",
+  "tiles": [
+    {
+      "id": "gw15-capitan-jornada15",
+      "type": "poll",
+      "date": "2026-12-09",
+      "featured": false,
+      "title": {
+        "es": "Encuesta: capitán de la Jornada 15",
+        "en": "Poll: Gameweek 15 captain"
+      },
+      "description": {
+        "es": "Haaland vuelve a ser el ancla, Barnes llega con el partido más fácil y Wirtz con la mejor forma. Vota por quién debe llevar el brazalete en la Jornada 15.",
+        "en": "Haaland is the anchor again, Barnes has the easiest fixture and Wirtz the best form. Vote for who should wear the armband in Gameweek 15."
+      },
+      "tag": "poll",
+      "cover": "/media/players/capitan.jpg",
+      "credit": "Bendito Fantasy",
+      "payload": {
+        "question": {
+          "es": "¿Quién debería ser tu capitán en la Jornada 15?",
+          "en": "Who should be your captain in Gameweek 15?"
+        },
+        "options": [
+          {
+            "id": "haaland",
+            "label": {
+              "es": "Erling Haaland (CHE, H)",
+              "en": "Erling Haaland (CHE, H)"
+            }
+          },
+          {
+            "id": "wirtz",
+            "label": {
+              "es": "Florian Wirtz (LEE, H)",
+              "en": "Florian Wirtz (LEE, H)"
+            }
+          },
+          {
+            "id": "barnes",
+            "label": {
+              "es": "Harvey Barnes (IPS, A)",
+              "en": "Harvey Barnes (IPS, A)"
+            }
+          },
+          {
+            "id": "bruno-fernandes",
+            "label": {
+              "es": "Bruno Fernandes (CRY, A)",
+              "en": "Bruno Fernandes (CRY, A)"
+            }
+          },
+          {
+            "id": "gibbs-white",
+            "label": {
+              "es": "Morgan Gibbs-White (SUN, A)",
+              "en": "Morgan Gibbs-White (SUN, A)"
+            }
+          },
+          {
+            "id": "tavernier",
+            "label": {
+              "es": "Marcus Tavernier (ARS, A)",
+              "en": "Marcus Tavernier (ARS, A)"
+            }
+          }
+        ],
+        "closesAt": "2026-12-12T13:30:00Z",
+        "expiresAt": "2026-12-15T21:00:00Z"
+      }
+    }
+  ]
+}
