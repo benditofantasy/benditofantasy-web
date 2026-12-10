@@ -7,6 +7,32 @@
   "date": "2026-12-02",
   "tiles": [
     {
+      "id": "gw13-mvp",
+      "type": "mvp",
+      "date": "2026-12-09",
+      "title": {
+        "es": "Rey de la Jornada 13",
+        "en": "King of Gameweek 13"
+      },
+      "description": {
+        "es": "Barnes marcó 2 goles en la victoria 2-1 del Newcastle sobre el Manchester United, coronándose Rey de la Jornada 13.",
+        "en": "Barnes scored 2 goals in Newcastle's 2-1 win over Manchester United, crowning him King of Gameweek 13."
+      },
+      "tag": "mvp",
+      "cover": "/media/players/harvey-barnes.jpg",
+      "credit": "Bendito Fantasy",
+      "payload": {
+        "gw": 13,
+        "season": "2026-27",
+        "playerName": "Barnes",
+        "points": 15,
+        "statLine": {
+          "es": "2 goles, 3 puntos de bonificación · NEW 2-1 MUN",
+          "en": "2 goals, 3 bonus points · NEW 2-1 MUN"
+        }
+      }
+    },
+    {
       "id": "bluesky-3n3rfzq2vlc26",
       "type": "social",
       "title": {

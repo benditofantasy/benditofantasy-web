@@ -7,6 +7,32 @@
   "date": "2026-12-01",
   "tiles": [
     {
+      "id": "gw14-mvp",
+      "type": "mvp",
+      "date": "2026-12-09",
+      "title": {
+        "es": "Rey de la Jornada 14",
+        "en": "King of Gameweek 14"
+      },
+      "description": {
+        "es": "Bruno Fernandes marcó 1 gol y dio 2 asistencias en la victoria 3-1 del Manchester United sobre el Coventry, coronándose Rey de la Jornada 14.",
+        "en": "Bruno Fernandes scored 1 goal and registered 2 assists in Manchester United's 3-1 win over Coventry, crowning him King of Gameweek 14."
+      },
+      "tag": "mvp",
+      "cover": "/media/players/bruno-fernandes-2.jpg",
+      "credit": "Bendito Fantasy",
+      "payload": {
+        "gw": 14,
+        "season": "2026-27",
+        "playerName": "Bruno Fernandes",
+        "points": 16,
+        "statLine": {
+          "es": "1 gol, 2 asistencias, 3 puntos de bonificación · MUN 3-1 COV",
+          "en": "1 goal, 2 assists, 3 bonus points · MUN 3-1 COV"
+        }
+      }
+    },
+    {
       "id": "gw14-podcast",
       "type": "podcast",
       "featured": true,
