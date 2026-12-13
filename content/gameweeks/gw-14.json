@@ -340,7 +340,7 @@
       "tag": "data",
       "cover": "/media/thumbnails/stats-card.jpg",
       "credit": "Datos: FPL oficial",
-      "date": "2026-12-08",
+      "date": "2026-12-13",
       "payload": {
         "columns": [
           {
@@ -359,8 +359,8 @@
         "rows": [
           [
             "Haaland",
-            9.82,
-            1.01
+            11.51,
+            1.03
           ],
           [
             "Barry",
@@ -369,13 +369,13 @@
           ],
           [
             "Isak",
-            7.5,
+            7.65,
             0.64
           ],
           [
             "Calvert-Lewin",
-            7.03,
-            0.73
+            7.57,
+            0.74
           ],
           [
             "Evanilson",
@@ -383,14 +383,14 @@
             1.37
           ],
           [
+            "Thiago",
+            5.92,
+            1.3
+          ],
+          [
             "Mbeumo",
             5.5,
             2.21
-          ],
-          [
-            "Thiago",
-            5.39,
-            1.27
           ],
           [
             "B.Fernandes",
@@ -409,13 +409,13 @@
           ],
           [
             "Barnes",
-            4.71,
-            1.53
+            4.73,
+            1.69
           ],
           [
-            "N.Jackson",
-            4.22,
-            1.19
+            "Gonzalo",
+            4.58,
+            0.79
           ]
         ]
       }
