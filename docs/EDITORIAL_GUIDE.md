@@ -182,7 +182,7 @@ La primera mención de cada jugador en el artículo va con la etiqueta `<Jugador
 <Jugador>Nico Jackson</Jugador>
 ```
 
-Se ve en negritas y abre app.benditofantasy.com con la pregunta del jugador ya cargada ("dame un resumen de Nico Jackson"; en la versión en inglés, "tell me about Nico Jackson"). Si la app conoce al jugador por otro nombre, se indica con `consulta`:
+Se ve en negritas y abre app.benditofantasy.com con el nombre del jugador ya cargado como pregunta; la app responde a un nombre solo con la ficha determinista del jugador. Si la app conoce al jugador por otro nombre, se indica con `consulta`:
 
 ```mdx
 <Jugador consulta="Jackson">Nico Jackson</Jugador>

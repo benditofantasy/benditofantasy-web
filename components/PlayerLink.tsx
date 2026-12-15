@@ -16,7 +16,7 @@ function textOf(node: ReactNode): string {
 
 /**
  * A player's name in an article, shown in bold, that opens the analytics app
- * with that player's summary question already loaded.
+ * with that player's name already loaded as the question.
  *
  * MDX usage (first mention of each player): <Jugador>Nico Jackson</Jugador>
  */
@@ -31,7 +31,7 @@ export default function PlayerLink({ children, consulta, lang }: PlayerLinkProps
 
   return (
     <a
-      href={playerQuestionUrl(name, lang)}
+      href={playerQuestionUrl(name)}
       className="player-link"
       title={title}
       target="_blank"
