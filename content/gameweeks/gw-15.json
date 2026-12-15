@@ -28,6 +28,37 @@
       }
     },
     {
+      "id": "gw15-jornada-de-extremos",
+      "type": "article",
+      "date": "2026-12-15",
+      "featured": false,
+      "title": {
+        "es": "Jornada de extremos: lo que dejó la Jornada 15",
+        "en": "A Gameweek of Extremes: What Gameweek 15 Left Us"
+      },
+      "description": {
+        "es": "Del 3-3 entre Manchester City y Chelsea al 0-0 en Anfield: el triplete de Nico Jackson, los capitanes que fallaron y lo que hay que vigilar en nuestros equipos de Fantasy para la Jornada 16.",
+        "en": "From Manchester City's 3-3 with Chelsea to a 0-0 at Anfield: Nico Jackson's hat-trick, the captains who blanked and what to watch in our Fantasy teams for Gameweek 16."
+      },
+      "tag": "article",
+      "cover": "/media/players/manzambi.jpg",
+      "badge": {
+        "es": "Jornada 15",
+        "en": "Gameweek 15"
+      },
+      "credit": "Leo Darutto",
+      "link": {
+        "href": "/articulo/jornada-de-extremos",
+        "label": {
+          "es": "Leer más",
+          "en": "Read more"
+        }
+      },
+      "payload": {
+        "slug": "jornada-de-extremos"
+      }
+    },
+    {
       "id": "gw15-capitan-jornada15",
       "type": "poll",
       "date": "2026-12-09",
