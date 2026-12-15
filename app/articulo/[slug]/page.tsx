@@ -3,15 +3,24 @@ import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import ArticleLanguageView from "@/components/ArticleLanguageView";
 import BlueskyPost from "@/components/BlueskyPost";
+import PlayerLink from "@/components/PlayerLink";
 import PollEmbedFromId from "@/components/PollEmbedFromId";
+import type { ReactNode } from "react";
+import type { ArticleLang } from "@/lib/app-links";
 import { getArticle, getArticleSlugs } from "@/lib/content";
 
 /** Custom tags usable inside an article's MDX body. General infra for any
  *  future embeddable tool, not poll-specific — add more entries here. */
-const mdxComponents = {
-  Poll: ({ id }: { id: string }) => <PollEmbedFromId id={id} />,
-  BlueskyPost,
-};
+function mdxComponents(lang: ArticleLang) {
+  return {
+    Poll: ({ id }: { id: string }) => <PollEmbedFromId id={id} />,
+    BlueskyPost,
+    /** <Jugador>Nico Jackson</Jugador>: bold name linking to the app's player summary. */
+    Jugador: (props: { children: ReactNode; consulta?: string }) => (
+      <PlayerLink {...props} lang={lang} />
+    ),
+  };
+}
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -69,10 +78,10 @@ export default async function ArticlePage({ params }: PageProps) {
     <ArticleLanguageView
       es={article}
       en={englishArticle}
-      esBody={<MDXRemote source={article.body} components={mdxComponents} />}
+      esBody={<MDXRemote source={article.body} components={mdxComponents("es")} />}
       enBody={
         englishArticle ? (
-          <MDXRemote source={englishArticle.body} components={mdxComponents} />
+          <MDXRemote source={englishArticle.body} components={mdxComponents("en")} />
         ) : undefined
       }
     />

@@ -174,6 +174,22 @@ Se permite:
 
 No se deben introducir recursos de ritmo propios de otro autor sin autorización.
 
+### Nombres de jugadores con enlace a la app
+
+La primera mención de cada jugador en el artículo va con la etiqueta `<Jugador>` en lugar de negritas:
+
+```mdx
+<Jugador>Nico Jackson</Jugador>
+```
+
+Se ve en negritas y abre app.benditofantasy.com con la pregunta del jugador ya cargada ("dame un resumen de Nico Jackson"; en la versión en inglés, "tell me about Nico Jackson"). Si la app conoce al jugador por otro nombre, se indica con `consulta`:
+
+```mdx
+<Jugador consulta="Jackson">Nico Jackson</Jugador>
+```
+
+Las menciones siguientes del mismo jugador quedan como texto normal. No se usa dentro de pull quotes ni de frases completas en negritas. Se aplica igual en el archivo en inglés.
+
 ---
 
 ## Pull quotes
