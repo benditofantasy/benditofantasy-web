@@ -207,6 +207,19 @@ body {
 .prose-editorial a:hover {
   color: var(--color-accent);
 }
+/* Player names linking to the app (<Jugador> in MDX): they read as the bold
+ * name they replaced, with a light dotted underline as the only hint. */
+.prose-editorial a.player-link {
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.prose-editorial a.player-link:hover {
+  color: var(--color-accent);
+  text-decoration-style: solid;
+}
 .prose-editorial blockquote {
   border-left: 3px solid var(--bf-teal);
   padding-left: 1.25rem;
