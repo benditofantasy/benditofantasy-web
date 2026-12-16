@@ -1,0 +1,79 @@
+{
+  "gw": 16,
+  "label": {
+    "es": "Jornada 16",
+    "en": "Gameweek 16"
+  },
+  "date": "2026-12-15",
+  "tiles": [
+    {
+      "id": "gw16-capitan-jornada16",
+      "type": "poll",
+      "date": "2026-12-15",
+      "featured": false,
+      "title": {
+        "es": "Encuesta: capitán de la Jornada 16",
+        "en": "Poll: Gameweek 16 captain"
+      },
+      "description": {
+        "es": "Haaland sigue siendo el ancla, pero Calvert-Lewin, Groß, Tavernier y Ødegaard tienen partidos de dificultad 2 en casa. Vota por quién debe llevar el brazalete en la Jornada 16.",
+        "en": "Haaland is still the anchor, but Calvert-Lewin, Groß, Tavernier and Ødegaard all have difficulty-2 home fixtures. Vote for who should wear the armband in Gameweek 16."
+      },
+      "tag": "poll",
+      "cover": "/media/players/capitan.jpg",
+      "credit": "Bendito Fantasy",
+      "payload": {
+        "question": {
+          "es": "¿Quién debería ser tu capitán en la Jornada 16?",
+          "en": "Who should be your captain in Gameweek 16?"
+        },
+        "options": [
+          {
+            "id": "haaland",
+            "label": {
+              "es": "Erling Haaland (HUL, H)",
+              "en": "Erling Haaland (HUL, H)"
+            }
+          },
+          {
+            "id": "jackson",
+            "label": {
+              "es": "Nicolas Jackson (CHE, A)",
+              "en": "Nicolas Jackson (CHE, A)"
+            }
+          },
+          {
+            "id": "calvert-lewin",
+            "label": {
+              "es": "Dominic Calvert-Lewin (FUL, H)",
+              "en": "Dominic Calvert-Lewin (FUL, H)"
+            }
+          },
+          {
+            "id": "gross",
+            "label": {
+              "es": "Pascal Groß (IPS, H)",
+              "en": "Pascal Groß (IPS, H)"
+            }
+          },
+          {
+            "id": "tavernier",
+            "label": {
+              "es": "Marcus Tavernier (COV, H)",
+              "en": "Marcus Tavernier (COV, H)"
+            }
+          },
+          {
+            "id": "odegaard",
+            "label": {
+              "es": "Martin Ødegaard (MUN, H)",
+              "en": "Martin Ødegaard (MUN, H)"
+            }
+          }
+        ],
+        "closesAt": "2026-12-19T11:00:00Z",
+        "expiresAt": "2026-12-22T21:00:00Z"
+      }
+    }
+  ]
+}
