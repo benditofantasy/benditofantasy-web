@@ -7,6 +7,32 @@
   "date": "2026-12-09",
   "tiles": [
     {
+      "id": "gw15-mvp",
+      "type": "mvp",
+      "date": "2026-12-15",
+      "title": {
+        "es": "Rey de la Jornada 15",
+        "en": "King of Gameweek 15"
+      },
+      "description": {
+        "es": "Nicolas Jackson marcó 3 goles y dio 1 asistencia en la victoria 6-0 del Aston Villa sobre el Coventry, coronándose Rey de la Jornada 15.",
+        "en": "Nicolas Jackson scored 3 goals and registered 1 assist in Aston Villa's 6-0 win over Coventry, crowning him King of Gameweek 15."
+      },
+      "tag": "mvp",
+      "cover": "/media/players/nicolas-jackson.jpg",
+      "credit": "Bendito Fantasy",
+      "payload": {
+        "gw": 15,
+        "season": "2026-27",
+        "playerName": "Nicolas Jackson",
+        "points": 20,
+        "statLine": {
+          "es": "Hat-trick, 1 asistencia, 3 puntos de bonificación · COV 0-6 AVL",
+          "en": "Hat-trick, 1 assist, 3 bonus points · COV 0-6 AVL"
+        }
+      }
+    },
+    {
       "id": "gw15-podcast",
       "type": "podcast",
       "featured": true,
