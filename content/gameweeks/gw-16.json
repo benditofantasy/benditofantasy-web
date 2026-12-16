@@ -7,6 +7,27 @@
   "date": "2026-12-15",
   "tiles": [
     {
+      "id": "gw16-podcast",
+      "type": "podcast",
+      "featured": true,
+      "title": {
+        "es": "Jornada 16",
+        "en": "Gameweek 16"
+      },
+      "description": {
+        "es": "Se acerca el final de la primera tanda de chips en Fantasy Premier League y GW16 ofrece una oportunidad interesante para utilizar el Free Hit. Pero ¿qué jugadores debemos elegir?",
+        "en": "Bendito Fantasy's Gameweek 16 podcast episode."
+      },
+      "tag": "podcast",
+      "cover": "/media/gw16-podcast.jpg",
+      "credit": "Bendito Fantasy",
+      "date": "2026-12-16",
+      "payload": {
+        "youtubeId": "97rEe-kwMRM",
+        "duration": "1:03:09"
+      }
+    },
+    {
       "id": "gw16-capitan-jornada16",
       "type": "poll",
       "date": "2026-12-15",
