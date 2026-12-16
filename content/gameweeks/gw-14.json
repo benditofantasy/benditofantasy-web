@@ -340,7 +340,7 @@
       "tag": "data",
       "cover": "/media/thumbnails/stats-card.jpg",
       "credit": "Datos: FPL oficial",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "payload": {
         "columns": [
           {
@@ -398,6 +398,11 @@
             1.3
           ],
           [
+            "McBurnie",
+            5.22,
+            0.41
+          ],
+          [
             "Gibbs-White",
             5.06,
             3.34
@@ -411,11 +416,6 @@
             "Tavernier",
             4.82,
             2.85
-          ],
-          [
-            "Gonzalo",
-            4.8,
-            0.79
           ]
         ]
       }
