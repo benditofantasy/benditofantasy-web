@@ -263,7 +263,7 @@
       "tag": "data",
       "cover": "/media/thumbnails/stats-card.jpg",
       "credit": "Datos: FPL oficial",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "payload": {
         "columns": [
           {
@@ -292,23 +292,28 @@
           ],
           [
             "Barry",
-            9.24,
+            9.35,
             0.51
           ],
           [
             "Isak",
-            8.21,
+            8.16,
             0.65
           ],
           [
             "Mbeumo",
-            6.62,
-            2.28
+            6.8,
+            2.49
           ],
           [
             "N.Jackson",
             6.46,
             1.22
+          ],
+          [
+            "B.Fernandes",
+            6.37,
+            4.31
           ],
           [
             "Thiago",
@@ -321,24 +326,19 @@
             1.42
           ],
           [
-            "McBurnie",
-            5.22,
-            0.41
-          ],
-          [
             "Barnes",
             5.2,
             1.95
           ],
           [
             "Gibbs-White",
-            5.06,
-            3.34
+            5.12,
+            3.67
           ],
           [
-            "B.Fernandes",
-            5.02,
-            3.93
+            "Tavernier",
+            4.93,
+            2.99
           ]
         ]
       }
