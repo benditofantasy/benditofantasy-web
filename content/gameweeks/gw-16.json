@@ -7,6 +7,32 @@
   "date": "2026-12-15",
   "tiles": [
     {
+      "id": "gw16-mvp",
+      "type": "mvp",
+      "date": "2026-12-22",
+      "title": {
+        "es": "Rey de la Jornada 16",
+        "en": "King of Gameweek 16"
+      },
+      "description": {
+        "es": "Barnes marcó 2 goles y dio 1 asistencia en la victoria 4-1 del Newcastle sobre el Brentford, coronándose Rey de la Jornada 16.",
+        "en": "Barnes scored 2 goals and registered 1 assist in Newcastle's 4-1 win over Brentford, crowning him King of Gameweek 16."
+      },
+      "tag": "mvp",
+      "cover": "/media/players/harvey-barnes.jpg",
+      "credit": "Bendito Fantasy",
+      "payload": {
+        "gw": 16,
+        "season": "2026-27",
+        "playerName": "Barnes",
+        "points": 18,
+        "statLine": {
+          "es": "2 goles, 1 asistencia, 3 puntos de bonificación · BRE 1-4 NEW",
+          "en": "2 goals, 1 assist, 3 bonus points · BRE 1-4 NEW"
+        }
+      }
+    },
+    {
       "id": "gw16-podcast",
       "type": "podcast",
       "featured": true,
