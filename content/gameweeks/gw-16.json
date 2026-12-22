@@ -54,6 +54,37 @@
       }
     },
     {
+      "id": "gw16-dobletes-fiebre-calvert-lewin-boxing-day",
+      "type": "article",
+      "date": "2026-12-22",
+      "featured": false,
+      "title": {
+        "es": "Dobletes, fiebre Calvert-Lewin y un Boxing Day para escalar posiciones",
+        "en": "Braces, Calvert-Lewin Fever and a Boxing Day to Climb the Ranks"
+      },
+      "description": {
+        "es": "Una jornada llena de dobletes, Barnes brillando en la banca de 700,000 managers, Arsenal sufriendo ante un United que pasa la Navidad en el último lugar y el récord negro de Ipswich.",
+        "en": "A gameweek full of braces, Barnes shining on the bench of 700,000 managers, Arsenal sweating against a United side spending Christmas bottom of the table, and Ipswich's grim record."
+      },
+      "tag": "article",
+      "cover": "/media/players/gakpo.jpg",
+      "badge": {
+        "es": "Jornada 16",
+        "en": "Gameweek 16"
+      },
+      "credit": "Leo Darutto",
+      "link": {
+        "href": "/articulo/dobletes-fiebre-calvert-lewin-boxing-day",
+        "label": {
+          "es": "Leer más",
+          "en": "Read more"
+        }
+      },
+      "payload": {
+        "slug": "dobletes-fiebre-calvert-lewin-boxing-day"
+      }
+    },
+    {
       "id": "gw16-capitan-jornada16",
       "type": "poll",
       "date": "2026-12-15",
