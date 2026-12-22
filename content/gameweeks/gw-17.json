@@ -1,0 +1,43 @@
+{
+  "gw": 17,
+  "label": {
+    "es": "Jornada 17",
+    "en": "Gameweek 17"
+  },
+  "date": "2026-12-22",
+  "tiles": [
+    {
+      "id": "gw17-capitan-jornada17",
+      "type": "poll",
+      "date": "2026-12-22",
+      "featured": false,
+      "title": {
+        "es": "Encuesta: capitán de la Jornada 17",
+        "en": "Poll: Gameweek 17 captain"
+      },
+      "description": {
+        "es": "Haaland llega con la mejor forma del grupo aunque visita a Newcastle. Bruno Fernandes recibe a Forest con dificultad 2 y Barnes viene de una racha enorme. Vota por quién debe llevar el brazalete en la Jornada 17.",
+        "en": "Haaland arrives in the best form of the group even with a trip to Newcastle. Bruno Fernandes hosts Forest at difficulty 2 and Barnes is on a huge run. Vote for who should wear the armband in Gameweek 17."
+      },
+      "tag": "poll",
+      "cover": "/media/players/capitan.jpg",
+      "credit": "Bendito Fantasy",
+      "payload": {
+        "question": {
+          "es": "¿Quién debería ser tu capitán en la Jornada 17?",
+          "en": "Who should be your captain in Gameweek 17?"
+        },
+        "options": [
+          { "id": "haaland", "label": { "es": "Erling Haaland (NEW, A)", "en": "Erling Haaland (NEW, A)" } },
+          { "id": "bruno-fernandes", "label": { "es": "Bruno Fernandes (NFO, H)", "en": "Bruno Fernandes (NFO, H)" } },
+          { "id": "barnes", "label": { "es": "Harvey Barnes (MCI, H)", "en": "Harvey Barnes (MCI, H)" } },
+          { "id": "calvert-lewin", "label": { "es": "Dominic Calvert-Lewin (AVL, A)", "en": "Dominic Calvert-Lewin (AVL, A)" } },
+          { "id": "gross", "label": { "es": "Pascal Groß (FUL, A)", "en": "Pascal Groß (FUL, A)" } },
+          { "id": "rogers", "label": { "es": "Morgan Rogers (COV, A)", "en": "Morgan Rogers (COV, A)" } }
+        ],
+        "closesAt": "2026-12-26T11:00:00Z",
+        "expiresAt": "2026-12-28T21:00:00Z"
+      }
+    }
+  ]
+}
