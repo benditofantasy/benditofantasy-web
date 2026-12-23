@@ -152,6 +152,33 @@
         "closesAt": "2026-12-19T11:00:00Z",
         "expiresAt": "2026-12-22T21:00:00Z"
       }
+    },
+    {
+      "id": "bluesky-3n5ccyiwq2u2z",
+      "type": "social",
+      "title": {
+        "es": "Nueva publicación",
+        "en": "New post"
+      },
+      "description": {
+        "es": "Dobletes por todos lados, Barnes brillando en la banca de 700 mil managers y un United último en Navidad. Antes del Boxing Day, un dato que vale oro para tu capitanía. El resumen de la jornada 16: ben",
+        "en": "Dobletes por todos lados, Barnes brillando en la banca de 700 mil managers y un United último en Navidad. Antes del Boxing Day, un dato que vale oro para tu capitanía. El resumen de la jornada 16: ben"
+      },
+      "tag": "social",
+      "cover": "/media/thumbnails/social-card-2.jpg",
+      "credit": "Bendito Fantasy",
+      "payload": {
+        "platform": "bluesky",
+        "postUrl": "https://bsky.app/profile/benditofantasy.bsky.social/post/3n5ccyiwq2u2z",
+        "handle": "@benditofantasy",
+        "atUri": "at://did:plc:b5jfumu2wijvw3g3mtyadlk2/app.bsky.feed.post/3n5ccyiwq2u2z",
+        "cid": "bafyreieojzk355dttvh56p5jp5nivlglnrz7z3vjl3juby23lygv4y4yga",
+        "text": {
+          "es": "Dobletes por todos lados, Barnes brillando en la banca de 700 mil managers y un United último en Navidad. Antes del Boxing Day, un dato que vale oro para tu capitanía. El resumen de la jornada 16: benditofantasy.com/articulo/dobletes-fiebre-calvert-lewin-boxing-day",
+          "en": "Dobletes por todos lados, Barnes brillando en la banca de 700 mil managers y un United último en Navidad. Antes del Boxing Day, un dato que vale oro para tu capitanía. El resumen de la jornada 16: benditofantasy.com/articulo/dobletes-fiebre-calvert-lewin-boxing-day"
+        }
+      },
+      "date": "2026-12-23"
     }
   ]
 }
