@@ -7,6 +7,27 @@
   "date": "2026-12-22",
   "tiles": [
     {
+      "id": "gw17-podcast",
+      "type": "podcast",
+      "featured": true,
+      "title": {
+        "es": "Jornada 17",
+        "en": "Gameweek 17"
+      },
+      "description": {
+        "es": "¡Llegó una de las mejores épocas del año para disfrutar de la Premier League! Boxing Day, jornadas consecutivas, rotaciones y muchas oportunidades para escalar posiciones en Fantasy Premier League.",
+        "en": "Bendito Fantasy's Gameweek 17 podcast episode."
+      },
+      "tag": "podcast",
+      "cover": "/media/gw17-podcast.jpg",
+      "credit": "Bendito Fantasy",
+      "date": "2026-12-24",
+      "payload": {
+        "youtubeId": "ysKAlE8NW-c",
+        "duration": "1:05:16"
+      }
+    },
+    {
       "id": "gw17-capitan-jornada17",
       "type": "poll",
       "date": "2026-12-22",
@@ -28,12 +49,48 @@
           "en": "Who should be your captain in Gameweek 17?"
         },
         "options": [
-          { "id": "haaland", "label": { "es": "Erling Haaland (NEW, A)", "en": "Erling Haaland (NEW, A)" } },
-          { "id": "bruno-fernandes", "label": { "es": "Bruno Fernandes (NFO, H)", "en": "Bruno Fernandes (NFO, H)" } },
-          { "id": "barnes", "label": { "es": "Harvey Barnes (MCI, H)", "en": "Harvey Barnes (MCI, H)" } },
-          { "id": "calvert-lewin", "label": { "es": "Dominic Calvert-Lewin (AVL, A)", "en": "Dominic Calvert-Lewin (AVL, A)" } },
-          { "id": "gross", "label": { "es": "Pascal Groß (FUL, A)", "en": "Pascal Groß (FUL, A)" } },
-          { "id": "rogers", "label": { "es": "Morgan Rogers (COV, A)", "en": "Morgan Rogers (COV, A)" } }
+          {
+            "id": "haaland",
+            "label": {
+              "es": "Erling Haaland (NEW, A)",
+              "en": "Erling Haaland (NEW, A)"
+            }
+          },
+          {
+            "id": "bruno-fernandes",
+            "label": {
+              "es": "Bruno Fernandes (NFO, H)",
+              "en": "Bruno Fernandes (NFO, H)"
+            }
+          },
+          {
+            "id": "barnes",
+            "label": {
+              "es": "Harvey Barnes (MCI, H)",
+              "en": "Harvey Barnes (MCI, H)"
+            }
+          },
+          {
+            "id": "calvert-lewin",
+            "label": {
+              "es": "Dominic Calvert-Lewin (AVL, A)",
+              "en": "Dominic Calvert-Lewin (AVL, A)"
+            }
+          },
+          {
+            "id": "gross",
+            "label": {
+              "es": "Pascal Groß (FUL, A)",
+              "en": "Pascal Groß (FUL, A)"
+            }
+          },
+          {
+            "id": "rogers",
+            "label": {
+              "es": "Morgan Rogers (COV, A)",
+              "en": "Morgan Rogers (COV, A)"
+            }
+          }
         ],
         "closesAt": "2026-12-26T11:00:00Z",
         "expiresAt": "2026-12-28T21:00:00Z"
