@@ -369,6 +369,33 @@
           ]
         ]
       }
+    },
+    {
+      "id": "bluesky-3n5fdbgsu3x2i",
+      "type": "social",
+      "title": {
+        "es": "Nueva publicación",
+        "en": "New post"
+      },
+      "description": {
+        "es": "La fiebre Calvert-Lewin y el regalo de siempre de Haaland llegan en una de las mejores épocas para escalar en FPL 🎄\n\nBoxing Day, rotaciones, los últimos chips y los jugadores para el maratón navideño",
+        "en": "La fiebre Calvert-Lewin y el regalo de siempre de Haaland llegan en una de las mejores épocas para escalar en FPL 🎄\n\nBoxing Day, rotaciones, los últimos chips y los jugadores para el maratón navideño"
+      },
+      "tag": "social",
+      "cover": "/media/thumbnails/social-card-1.jpg",
+      "credit": "Bendito Fantasy",
+      "payload": {
+        "platform": "bluesky",
+        "postUrl": "https://bsky.app/profile/benditofantasy.bsky.social/post/3n5fdbgsu3x2i",
+        "handle": "@benditofantasy",
+        "atUri": "at://did:plc:b5jfumu2wijvw3g3mtyadlk2/app.bsky.feed.post/3n5fdbgsu3x2i",
+        "cid": "bafyreia4kar36ezmf7qgk4h4njwfei6xwopb7tdqimt2zl7lu45sdkxc6u",
+        "text": {
+          "es": "La fiebre Calvert-Lewin y el regalo de siempre de Haaland llegan en una de las mejores épocas para escalar en FPL 🎄\n\nBoxing Day, rotaciones, los últimos chips y los jugadores para el maratón navideño.\n\n¡Felices fiestas y flechas verdes!\nbenditofantasy.com/?item=gw17-podcast",
+          "en": "La fiebre Calvert-Lewin y el regalo de siempre de Haaland llegan en una de las mejores épocas para escalar en FPL 🎄\n\nBoxing Day, rotaciones, los últimos chips y los jugadores para el maratón navideño.\n\n¡Felices fiestas y flechas verdes!\nbenditofantasy.com/?item=gw17-podcast"
+        }
+      },
+      "date": "2026-12-24"
     }
   ]
 }
