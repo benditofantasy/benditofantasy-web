@@ -7,6 +7,32 @@
   "date": "2026-12-22",
   "tiles": [
     {
+      "id": "gw17-mvp",
+      "type": "mvp",
+      "date": "2026-12-28",
+      "title": {
+        "es": "Rey de la Jornada 17",
+        "en": "King of Gameweek 17"
+      },
+      "description": {
+        "es": "João Pedro marcó 3 goles en la victoria 3-1 del Chelsea sobre el Coventry, coronándose Rey de la Jornada 17.",
+        "en": "João Pedro scored 3 goals in Chelsea's 3-1 win over Coventry, crowning him King of Gameweek 17."
+      },
+      "tag": "mvp",
+      "cover": "/media/players/joao-pedro.jpg",
+      "credit": "Bendito Fantasy",
+      "payload": {
+        "gw": 17,
+        "season": "2026-27",
+        "playerName": "João Pedro",
+        "points": 17,
+        "statLine": {
+          "es": "Hat-trick, 3 puntos de bonificación · COV 1-3 CHE",
+          "en": "Hat-trick, 3 bonus points · COV 1-3 CHE"
+        }
+      }
+    },
+    {
       "id": "gw17-podcast",
       "type": "podcast",
       "featured": true,
