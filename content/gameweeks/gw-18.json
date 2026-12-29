@@ -1,0 +1,79 @@
+{
+  "gw": 18,
+  "label": {
+    "es": "Jornada 18",
+    "en": "Gameweek 18"
+  },
+  "date": "2026-12-29",
+  "tiles": [
+    {
+      "id": "gw18-capitan-jornada18",
+      "type": "poll",
+      "date": "2026-12-29",
+      "featured": false,
+      "title": {
+        "es": "Encuesta: capitán de la Jornada 18",
+        "en": "Poll: Gameweek 18 captain"
+      },
+      "description": {
+        "es": "Haaland sigue con la mejor forma del grupo y visita a Everton. Barnes recibe a Forest y Bruno Fernandes a Sunderland, ambos con dificultad 2. Vota por quién debe llevar el brazalete en la Jornada 18.",
+        "en": "Haaland still has the best form of the group and visits Everton. Barnes hosts Forest and Bruno Fernandes hosts Sunderland, both at difficulty 2. Vote for who should wear the armband in Gameweek 18."
+      },
+      "tag": "poll",
+      "cover": "/media/players/capitan.jpg",
+      "credit": "Bendito Fantasy",
+      "payload": {
+        "question": {
+          "es": "¿Quién debería ser tu capitán en la Jornada 18?",
+          "en": "Who should be your captain in Gameweek 18?"
+        },
+        "options": [
+          {
+            "id": "haaland",
+            "label": {
+              "es": "Erling Haaland (EVE, A)",
+              "en": "Erling Haaland (EVE, A)"
+            }
+          },
+          {
+            "id": "barnes",
+            "label": {
+              "es": "Harvey Barnes (NFO, H)",
+              "en": "Harvey Barnes (NFO, H)"
+            }
+          },
+          {
+            "id": "bruno-fernandes",
+            "label": {
+              "es": "Bruno Fernandes (SUN, H)",
+              "en": "Bruno Fernandes (SUN, H)"
+            }
+          },
+          {
+            "id": "calvert-lewin",
+            "label": {
+              "es": "Dominic Calvert-Lewin (HUL, A)",
+              "en": "Dominic Calvert-Lewin (HUL, A)"
+            }
+          },
+          {
+            "id": "gross",
+            "label": {
+              "es": "Pascal Groß (TOT, A)",
+              "en": "Pascal Groß (TOT, A)"
+            }
+          },
+          {
+            "id": "rogers",
+            "label": {
+              "es": "Morgan Rogers (IPS, A)",
+              "en": "Morgan Rogers (IPS, A)"
+            }
+          }
+        ],
+        "closesAt": "2026-12-29T18:00:00Z",
+        "expiresAt": "2026-12-31T21:00:00Z"
+      }
+    }
+  ]
+}
